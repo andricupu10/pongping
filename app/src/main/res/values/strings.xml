@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PingPulse</string>
+    <string name="nav_speedtest">Speedtest</string>
+    <string name="nav_ping_game">Ping Game</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="notification_channel_name">Monitor Ping Live</string>
+    <string name="notification_channel_desc">Menampilkan latensi ping, jitter, dan packet loss secara real-time saat bermain game.</string>
+    <string name="notification_stop_action">Hentikan</string>
+    <string name="notification_title_default">PingPulse Aktif</string>
+    <string name="notification_text_connecting">Menghubungkan ke server game…</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PingPulse",
+  "description": "Aplikasi speedtest internet dan monitor ping real-time untuk bermain game di Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
